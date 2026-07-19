@@ -1,0 +1,170 @@
+{
+  "User": [
+    {
+      "_id": "mock_7m3w56y5n",
+      "createdAt": "2026-07-19T10:38:25.104Z",
+      "phoneNumber": "+919999999999",
+      "isVerified": true
+    }
+  ],
+  "Booking": [
+    {
+      "itemId": "a1",
+      "type": "activity",
+      "destinationId": "rishikesh",
+      "startDate": "2026-07-22T18:30:00.000Z",
+      "endDate": "2026-07-24T18:30:00.000Z",
+      "quantityBooked": 3,
+      "userPhoneNumber": "+919999999999",
+      "_id": "mock_9zl4rfpt4",
+      "createdAt": "2026-07-19T10:50:03.553Z"
+    },
+    {
+      "itemId": "a4",
+      "type": "activity",
+      "destinationId": "rishikesh",
+      "startDate": "2026-07-22T18:30:00.000Z",
+      "endDate": "2026-07-24T18:30:00.000Z",
+      "quantityBooked": 3,
+      "userPhoneNumber": "+919999999999",
+      "_id": "mock_b6xy3mzfj",
+      "createdAt": "2026-07-19T10:50:03.555Z"
+    },
+    {
+      "itemId": "a7",
+      "type": "activity",
+      "destinationId": "rishikesh",
+      "startDate": "2026-07-22T18:30:00.000Z",
+      "endDate": "2026-07-24T18:30:00.000Z",
+      "quantityBooked": 3,
+      "userPhoneNumber": "+919999999999",
+      "_id": "mock_3k1rl4mkf",
+      "createdAt": "2026-07-19T10:50:03.556Z"
+    },
+    {
+      "itemId": "a5",
+      "type": "activity",
+      "destinationId": "rishikesh",
+      "startDate": "2026-07-22T18:30:00.000Z",
+      "endDate": "2026-07-24T18:30:00.000Z",
+      "quantityBooked": 3,
+      "userPhoneNumber": "+919999999999",
+      "_id": "mock_ndt4hfdwn",
+      "createdAt": "2026-07-19T10:50:03.557Z"
+    },
+    {
+      "itemId": "lh1",
+      "type": "hotel",
+      "destinationId": "rishikesh",
+      "startDate": "2026-07-22T18:30:00.000Z",
+      "endDate": "2026-07-24T18:30:00.000Z",
+      "quantityBooked": 3,
+      "userPhoneNumber": "+919999999999",
+      "_id": "mock_7cnskka7f",
+      "createdAt": "2026-07-19T10:50:03.558Z"
+    }
+  ],
+  "Listing": [
+    {
+      "_id": "l1",
+      "title": "Aloha on the Ganges",
+      "description": "A luxury resort overlooking the holy river Ganges, featuring top-notch wellness spa and yoga retreats.",
+      "location": "Rishikesh, Uttarakhand",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "price": 8500,
+      "category": "Stay",
+      "subCategory": "hotel",
+      "contact": "+919999999999",
+      "ownerName": "Manager Aloha",
+      "facilities": [
+        "Pool",
+        "Spa",
+        "Yoga",
+        "River View"
+      ],
+      "maxGuests": 2,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600"
+      ],
+      "createdAt": "2026-07-19T10:37:06.967Z"
+    },
+    {
+      "_id": "l2",
+      "title": "White Water Rafting — Grade 4",
+      "description": "Navigate the thrilling rapids of the Ganges with expert guides. Experience the ultimate adrenaline rush amidst the breathtaking Himalayan foothills.",
+      "location": "Rishikesh, Uttarakhand",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "price": 1200,
+      "category": "Activities",
+      "subCategory": "Extreme",
+      "contact": "+919999999999",
+      "ownerName": "Rafting Rishikesh",
+      "facilities": [
+        "Safety Gear",
+        "Expert Guide",
+        "First Aid"
+      ],
+      "maxGuests": 20,
+      "images": [
+        "https://images.unsplash.com/photo-1530866495561-507c9faab2ed?w=800"
+      ],
+      "createdAt": "2026-07-19T10:37:06.976Z"
+    },
+    {
+      "_id": "l3",
+      "title": "Royal Enfield Classic 350",
+      "description": "Rent a classic Cruiser bike to explore the beautiful valleys of Uttarakhand.",
+      "location": "Rishikesh, Uttarakhand",
+      "city": "Rishikesh",
+      "state": "Uttarakhand",
+      "price": 199,
+      "category": "Transport",
+      "subCategory": "bikes",
+      "contact": "+919999999999",
+      "ownerName": "Himalayan Rentals",
+      "facilities": [
+        "Helmet",
+        "2 Seats",
+        "Cruiser"
+      ],
+      "maxGuests": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1558981403-c5f91cbba527?w=600"
+      ],
+      "createdAt": "2026-07-19T10:37:06.976Z"
+    },
+    {
+      "title": "hooomw",
+      "description": "nice cozy apartment at the heart of mumbai.",
+      "location": "shastri nagar, mumbai",
+      "city": "mumbai",
+      "district": "",
+      "state": "maharastra",
+      "pincode": "",
+      "lowercaseLocation": "shastri nagar, mumbai",
+      "lowercaseCity": "mumbai",
+      "price": 5000,
+      "category": "Stay",
+      "subCategory": "other",
+      "contact": "7651976100",
+      "ownerName": "Yash",
+      "maxGuests": 5,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "facilities": [
+        "wifi",
+        "ac",
+        "kitchen"
+      ],
+      "images": [
+        "https://res.cloudinary.com/dpivz6l6k/image/upload/v1784457974/weekendwander_listings/febnysp997ko9jr8ynpr.jpg"
+      ],
+      "_id": "mock_icqhrkf6h",
+      "createdAt": "2026-07-19T10:45:03.100Z"
+    }
+  ]
+}

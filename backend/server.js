@@ -1,12 +1,22 @@
 const express = require('express');
 const cors = require('cors');
-const mongoose = require('mongoose');
 const dotenv = require('dotenv');
 const path = require('path');
 const Razorpay = require('razorpay');
 
 // 1. Load Environment Variables
 dotenv.config();
+
+// Enable MOCK DB if specified in environment
+if (process.env.USE_MOCK_DB === 'true') {
+  console.log('⚠️ [MOCK DB] Overriding mongoose module cache with mockMongoose');
+  const mockMongoose = require('./config/mockMongoose');
+  require.cache[require.resolve('mongoose')] = {
+    exports: mockMongoose
+  };
+}
+
+const mongoose = require('mongoose');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
